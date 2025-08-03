@@ -1,0 +1,117 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #3c3c3c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial;
+}
+.cajaPrincipal{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0px;
+    width: 80%;
+    max-width: 800px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px skyblue;
+    padding: 20px;
+}
+
+.cajaPrincipal h1{
+    font-weight: bold;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.cajaPrincipal input{
+    padding: 10px 5px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: 1px solid skyblue;
+    box-shadow: 0 0 10px skyblue;
+    margin-bottom: 20px;
+    width: 90%;
+    max-width: 500px;
+}
+
+#agregar{
+    padding: 10px 30px;
+    margin-bottom: 40px;
+    background-color: skyblue;
+    color: white;
+    border-radius: 20px;
+    border: 2px solid skyblue;
+    font-weight: bold;
+    font-size: 1rem;
+    text-shadow: 0 0 1px black;
+}
+#agregar:active{
+    background-color: rgb(29, 131, 171);
+    transform: translateY(3px);
+    box-shadow: 0 0 10px rgb(29, 131, 171);
+}
+
+.cajaPrincipal h3{
+    color: skyblue;
+}
+
+.cajaLista{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 95%;
+    background-color: rgb(238, 245, 248);
+    font-size: 1rem;    
+}
+.cajaLista ul li{
+    padding: 10px 1px;
+    list-style: none;  
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgb(204, 204, 204);    
+}
+.cajaLista ul li button{
+    width: 60px;
+    height: 20px;
+    align-items: center;
+    background-color: skyblue;
+    border: 0px solid skyblue;
+    border-radius: 8px;
+    color: white;
+    text-shadow: 0 0 3px black;
+}
+.cajaLista ul li button:active{
+    background-color: rgb(29, 131, 171);
+    transform: translateY(3px);
+    box-shadow: 0 0 10px rgb(29, 131, 171);
+}
+
+/*  */
+.cajaListaComplete{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 95%;
+    background-color: rgb(238, 250, 220);
+    font-size: 1rem;
+    text-decoration: line-through;
+    color: gray;
+}
+.cajaListaComplete ul li{
+    padding: 10px 1px;
+    list-style: none;  
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgb(204, 204, 204);
+}
+
